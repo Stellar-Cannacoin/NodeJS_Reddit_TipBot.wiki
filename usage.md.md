@@ -9,7 +9,7 @@ Tip a user in the comment sections
 + ### balance
 Get Reddit balance
 + ### send
-Send funds to external wallet
+Send funds to external wallet or Reddit user
 + ### deposit
 Deposit funds to Reddit account
 + ### help
@@ -37,6 +37,13 @@ The `balance` command allows you to get your current tipbot balance, by messagin
 - `balance`: Get tipbot balance.
 
 Example: `balance`
+
+### Withdrawal Command
+The `send` command allows you to send funds to a Reddit user, using messages. To use this command, simply create a new message to the tipbot with the following syntax:
+
+- `send {amount} to {u/reddit_username}`: Send funds to a Reddit user.
+
+Example: `send 1 to u/reddit_username`
   
 ### Withdrawal Command
 The `send` command allows you to withdraw funds to external wallet. To use this command, simply create a new message to the tipbot with the following syntax:
@@ -67,6 +74,12 @@ Example: `help`
 Send a new message to the user: `Stellar_TipBot`  
 Subject: `optional`  
 Body: `balance`    
+
+### Send funds to Reddit user
+Send a new message to the user: `Stellar_TipBot`  
+Subject: `optional`  
+Body: `send 1 to u/reddit_username`  
+
   
 ### Withdraw funds
 Send a new message to the user: `Stellar_TipBot`  
