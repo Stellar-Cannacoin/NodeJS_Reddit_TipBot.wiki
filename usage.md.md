@@ -5,7 +5,7 @@ The NodeJS_Reddit_TipBot provides several commands and features to facilitate cr
 
 
 ## Comment Commands
-#### Commands available in the comment section of posts
+Commands available in the comment section of posts
   
 ### Tip Command
 The `!canna` command allows you to tip a specific amount of CannaCoin to another Reddit user. To use this command, simply reply to the user's comment with the following syntax:
