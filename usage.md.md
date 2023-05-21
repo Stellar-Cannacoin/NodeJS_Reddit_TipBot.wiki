@@ -4,7 +4,18 @@ The NodeJS_Reddit_TipBot provides several commands and features to facilitate cr
 ***
 
 ## Commands
-- A
++ ### !canna
+Tip a user in the comment sections
++ ### balance
+Get Reddit balance
++ ### send
+Send funds to external wallet
++ ### deposit
+Deposit funds to Reddit account
++ ### help
+Get the help manual
++ ### link (coming soon)
+Link Reddit account with external wallet
 
 ## Comment Commands
 Commands available in the comment section of posts
