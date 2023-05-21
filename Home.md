@@ -4,7 +4,7 @@
 
 This wiki serves as a comprehensive guide for the NodeJS_Reddit_TipBot project. Here you will find detailed information, tutorials, and resources to help you understand and utilize the capabilities of the NodeJS_Reddit_TipBot.
 
-## About NodeJS_Reddit_TipBot
+## About CANNACOIN Reddit TipBot
 
 NodeJS_Reddit_TipBot is a powerful, open-source tip bot built on the Node.js platform specifically designed for the Reddit community. It enables users to easily send and receive cryptocurrency tips on Reddit, facilitating seamless transactions between users.
 
