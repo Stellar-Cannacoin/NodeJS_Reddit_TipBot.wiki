@@ -7,7 +7,7 @@ This guide will walk you through the initial setup steps required to get started
    - Clone the NodeJS_Reddit_TipBot repository to your local machine:
    
      ```
-     git clone https://github.com/your/repo.git
+     git clone https://github.com/Stellar-Cannacoin/NodeJS_Reddit_TipBot.git
      ```
    
    - Install the necessary dependencies by running the following command:
