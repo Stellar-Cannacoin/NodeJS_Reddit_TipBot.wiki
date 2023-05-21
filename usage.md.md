@@ -16,7 +16,7 @@ Example: `!canna 420.69`
 __If a user dosent have a account when tipped, one will be created on auto__
   
 ## Message Commands 
-#### Commands only available through private messaging
+Commands only available through private messaging
 
 ### Balance Command
 The `balance` command allows you to get your current tipbot balance, by messaging the the tipbot. To use this command, simply create a new message to the tipbot with the following syntax:
@@ -50,12 +50,12 @@ Example: `help`
 
 ## Examples
   
-__Return user balance__  
+### Return user balance
 Send a new message to the user: `Stellar_TipBot`  
 Subject: `optional`  
 Body: `balance`    
   
-__Withdraw funds__  
+### Withdraw funds
 Send a new message to the user: `Stellar_TipBot`  
 Subject: `optional`  
 Body: `send 1 GABC`  
