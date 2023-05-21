@@ -55,7 +55,7 @@ Stay up to date with the latest updates, new features, and bug fixes by referrin
 
 ## Need Help?
 
-If you have any questions, encounter issues, or need assistance with the NodeJS_Reddit_TipBot project, please don't hesitate to reach out to the community on our [official GitHub repository](https://github.com/example/nodejs-reddit-tipbot).
+If you have any questions, encounter issues, or need assistance with the NodeJS_Reddit_TipBot project, please don't hesitate to reach out to the community on our [official GitHub repository](https://github.com/Stellar-Cannacoin).
 
 We hope you find this wiki helpful and enjoy using the NodeJS_Reddit_TipBot!
 
