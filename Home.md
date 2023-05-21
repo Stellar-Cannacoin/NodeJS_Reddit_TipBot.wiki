@@ -1,4 +1,4 @@
-# Welcome to the NodeJS_Reddit_TipBot Wiki!
+# Welcome to Reddit TipBot Wiki!
 
 ![NodeJS_Reddit_TipBot Logo](https://example.com/logo.png)
 
