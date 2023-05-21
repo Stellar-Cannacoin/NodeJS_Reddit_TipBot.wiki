@@ -3,6 +3,8 @@ The NodeJS_Reddit_TipBot provides several commands and features to facilitate cr
 
 ***
 
+## Commands
+- A
 
 ## Comment Commands
 Commands available in the comment section of posts
