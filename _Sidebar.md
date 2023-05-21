@@ -1,4 +1,4 @@
-[````Website````](https://stellarcannacoin.org/)  
+[Website](https://stellarcannacoin.org/)  
 [````StashApp````](https:/stashapp.cloud/)  
 [````Reddit````](https://reddit.com/r/stellarcannacoin/)  
 [````Twitter````](https://twitter.com/StellarCanna)  
