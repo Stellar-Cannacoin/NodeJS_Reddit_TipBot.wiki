@@ -78,7 +78,7 @@ Body: `balance`
 ### Send funds to Reddit user
 Send a new message to the user: `Stellar_TipBot`  
 Subject: `optional`  
-Body: `send 1 to u/reddit_username`  
+Body: `send 1 u/reddit_username`  
 
   
 ### Withdraw funds
