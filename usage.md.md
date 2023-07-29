@@ -71,17 +71,17 @@ Example: `help`
 ## Examples
   
 ### Return user balance
-Send a new message to the user: `Stellar_TipBot`  
+Send a new message to the user: `Canna_Tips`  
 Subject: `optional`  
 Body: `balance`    
 
 ### Send funds to Reddit user
-Send a new message to the user: `Stellar_TipBot`  
+Send a new message to the user: `Canna_Tips`  
 Subject: `optional`  
 Body: `send 1 u/reddit_username`  
 
   
 ### Withdraw funds
-Send a new message to the user: `Stellar_TipBot`  
+Send a new message to the user: `Canna_Tips`  
 Subject: `optional`  
 Body: `send 1 GABC`  
