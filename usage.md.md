@@ -41,23 +41,23 @@ Example: `balance`
 ### Withdrawal Command
 The `send` command allows you to send funds to a Reddit user, using messages. To use this command, simply create a new message to the tipbot with the following syntax:
 
-- `send {amount} to {u/reddit_username}`: Send funds to a Reddit user.
+- `send {amount} {u/reddit_username}`: Send funds to a Reddit user.
 
-Example: `send 1 to u/reddit_username`
+Example: `send 1 u/reddit_username`
   
 ### Withdrawal Command
 The `send` command allows you to withdraw funds to external wallet. To use this command, simply create a new message to the tipbot with the following syntax:
 
-- `send {amount} to {address}`: Withdraw funds from tipbot to stellar wallet.
+- `send {amount} {address}`: Withdraw funds from tipbot to stellar wallet.
 
-Example: `send 1 to GABC`
+Example: `send 1 GABC`
   
 ### Deposit Command
 The `deposit` command allows you to get instructions on how to deposit to the tipbot. To use this command, simply create a new message to the tipbot with the following syntax:
 
-- `send {amount} to {address}`: Withdraw funds from tipbot to stellar wallet.
+- `send {amount} {address}`: Withdraw funds from tipbot to stellar wallet.
 
-Example: `send 1 to GABC`
+Example: `send 1 GABC`
   
 ### Help Command
 The `help` command will send you the help manual. You can invoke it by the following syntax:
