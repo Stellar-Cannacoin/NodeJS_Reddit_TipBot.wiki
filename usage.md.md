@@ -56,7 +56,7 @@ The `withdraw` command allows you to your linked Stellar wallet with the followi
 Example: `withdraw 1`
 
 ### Link Command
-The `help` command will send you the help manual. You can invoke it by the following syntax:
+The `link` will let you link your Reddit to an external wallet. You can invoke it by the following syntax:
 
 - `link {wallet}`: Get tipbot help manual
 
