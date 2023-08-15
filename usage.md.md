@@ -55,6 +55,16 @@ The `withdraw` command allows you to your linked Stellar wallet with the followi
 
 Example: `withdraw 1`
 
+### Flair Command
+The `flair` command to enable/disable custom flairs on your user account based on your Reddit user with the following syntax:
+Note: Flairs will auto-update every 24 hours or every time you use the `balance` command.
+
+- `flair {enable/disable} {karma/balance}`: To set your flair
+
+Example: `flair enable balance` - Set balance flair
+Example: `flair enable karma` - Set karma flair
+Example: `flair disable` - Disable flair
+
 ### Link Command
 The `link` will let you link your Reddit to an external wallet. You can invoke it by the following syntax:
 
