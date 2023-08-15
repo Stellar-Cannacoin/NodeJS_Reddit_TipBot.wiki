@@ -62,7 +62,9 @@ Note: Flairs will auto-update every 24 hours or every time you use the `balance`
 - `flair {enable/disable} {karma/balance}`: To set your flair
 
 Example: `flair enable balance` - Set balance flair
+
 Example: `flair enable karma` - Set karma flair
+
 Example: `flair disable` - Disable flair
 
 ### Link Command
